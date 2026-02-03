@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <title>Min Konfirmation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>Min Nonfirmation</h1>
+        <button class="menu-btn" onclick="goToMenu()">Menu</button>
+    </div>
+</header>
+
+<section class="info">
+    <h2>Du er inviteret</h2>
+    <p><strong>Dato:</strong> 12. maj 2026</p>
+    <p><strong>Tid:</strong> Kl. 13:00</p>
+    <p><strong>Adresse:</strong> Kirkevej 10, 1234 By</p>
+</section>
+
+<section class="rsvp">
+    <h2>Svar venligst</h2>
+    <input type="text" id="name" placeholder="Dit navn">
+    <select id="attending">
+        <option value="kommer">Jeg kommer</option>
+        <option value="kommer ikke">Jeg kommer ikke</option>
+    </select>
+    <p></p>
+    <button onclick="sendRSVP()">Send svar</button>
+    <p id="status"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
